@@ -72,3 +72,38 @@
 ## 目前結論
 
 此批資料已通過格式與 Schema 檢查，且 13 個取得 URL 已確認可連線；但仍有上述 URL 身分／範圍問題，並且尚未通過影片內容與時間戳核對，不能轉為 `published`。不應因 HTTP 200 或頁面可開啟就直接公開。
+
+
+## 本對話審核結果與 Git 交接（2026-12-10）
+
+本節依本對話上一輪已取得的頁面結果補回交接資訊，不是本次重新連線或重新審核。原先工作以 main `e49ecf634571f4f1bbd2faafb4fe34182e9f0999` 為起點；交接時目前工作區僅有尚無提交的 work 分支，先前未提交檔案與暫存頁面已不在。已保留遠端 main `8bb595a82b3bfc0575417dc28dbc5d32caae25ee` 的第一輪紀錄，建立 `review/episode-2024-12-08` 並補記本節。處理者：Codex。
+
+上一輪逐一 GET 13 個取得 URL 均回傳 HTTP 200，最終 URL 與草稿相同；已讀取商品文字，未登入或下單。原始影片與16個附時間點連結均為代理 CONNECT 403（網站 HTTP 000），未取得影音或字幕。因此以下每筆的時間、推薦／僅提及分類、理由與短句仍未核實。available 只表示頁面有下單入口，不保證現貨、結帳成功或全球可用。下表為外部查證，尚未修改 JSON。
+
+| 作品 | 推估時間（未核實，代理403） | 上一輪頁面觀察與待辦 |
+| --- | --- | --- |
+| 去投票吧！做出選擇 創造改變 | 07:30 | [Kobo](https://www.kobo.com/tw/zh/ebook/34z_rqquoz2uv38pjtkzya)：Kobo 新版 EPUB3，三位創作者相符；頁面 ISBN 9786264065122，草稿 9786264065108 不符。出版日 2026-07-30，不能當作直播版本；購買可用性 unknown。 |
+| 什麼是民主？ | 08:30 | [誠品](https://www.eslite.com/product/10012043902682564259001)：誠品繁體精裝；育苗團隊／瑪爾妲．碧娜／張淑英及 ISBN 9789865505066 相符。available：有下單入口但補貨中。 |
+| 這就是獨裁 | 08:35 | [誠品](https://www.eslite.com/product/10012043902682564265002)：誠品繁體精裝；育苗團隊／米格爾．卡薩爾／張淑英及 ISBN 9789865505080 相符。available：有下單入口但補貨中。 |
+| 如果我是市長 | 08:45 | [誠品](https://www.eslite.com/product/1003110712293850)：誠品第2版繁體精裝；創作者及 ISBN 9789570842890 相符。available：有下單入口，預購、12月下旬出貨；版本應補註。 |
+| 人，你有權利！ | 10:15 | [誠品](https://www.eslite.com/product/1003119012642305)：誠品繁體精裝；兩位作者、林蔚昀及 ISBN 9789862941775 相符。unavailable：貨到通知／補貨中，不代表絕版。 |
+| 自由的窄廊：國家與社會如何決定自由的命運 | 11:00 | [Kobo](https://www.kobo.com/tw/zh/ebook/yv_0ykxoyt2qhl5qbrvzww)：Kobo 諾貝爾經濟學獎新修訂版 EPUB3，頁面 ISBN 9786267645963，草稿 9786267645994 不符；出版日 2025-12-31。頁面除草稿三人外另列邱慛；版本及人員差異待處理，購買可用性 unknown。 |
+| 民主國家如何死亡：歷史所揭示的我們的未來 | 13:30 | [誠品](https://www.eslite.com/product/1002149592752166)：誠品是英文平裝、PENGUIN、ISBN 9780241381359，與草稿中文版 ISBN 9789571376387 不符。unavailable：貨到通知；需找中文版或明確改列英文版，不能視為已通過。 |
+| 火山怪獸大黑 | 20:15 | [誠品線上](https://www.eslite.com/product/1001277942682171330001)：誠品《火山怪獸大黑：獨歸崙主》，AB王／草神／海穹文化，繁體平裝 ISBN 9789860667493 相符。available：可下單但補書中；首部曲與直播推薦範圍仍未確認。 |
+| 哥吉拉-1.0 | 19:00 | 無取得 URL；電影正式資料及山崎貴／東寶欄位仍待確認，不猜補連結。 |
+| 盜獵者- 極樂 - BLISS | 04:15 | 無取得 URL；正式片名、J9團隊、集數及類型仍待確認。 |
+| Steel Ball Run 飆馬野郎 | 04:30 | [誠品線上](https://www.eslite.com/product/1001129221470202)：誠品《飆馬野郎 1》，荒木飛呂彥、東立、繁體平裝 ISBN 9789861169590；available：有下單入口。只證明第1集，未確認杜信彰及全套24集。 |
+| 地。—關於地球的運動— | 30:00 | [誠品線上](https://www.eslite.com/product/1001125622682205281002)：誠品《地。關於地球的運動 1》，魚豊／SCALY、尖端、繁體平裝 ISBN 9786263380547；available：可下單但補書中。草稿「魚豐」用字待核對，未確認全套8集。 |
+| 修理青春 | 21:45 | 無取得 URL；作品正式名、開發者水困、類型與題材仍待確認。 |
+| 紅眼露比 | 22:30 | [Steam](https://store.steampowered.com/app/1845250/Rubinite/)：Steam 為 Rubinite，開發 Cup Dog Games／GameWorks Ventures，發行 Cup Dog Games；available：有 Buy／Add to Cart。Red-Eyed Ruby 舊稱關係、中文名與全球區域仍待確認。 |
+| BAKUDO -鬥球的悠莉亞- | 23:15 | [Steam](https://store.steampowered.com/app/2275860/BAKUDO/)：Steam BAKUDO，SAYIL GAMES／SHUEISHA GAMES；正式版 unavailable（尚未上市），另有免費 Boss Rush Demo。purchase 與 Free Demo 混列待拆分；中文副標、派對標籤及全球範圍待確認。 |
+| 阿雷塔（YARETA） | 23:40 | [Steam](https://store.steampowered.com/app/3230380/YARETA/)：Steam YARETA，Mariana Games；正式版尚未上市，另有 Join Playtest，資格未測試，取得方式 unknown；中文開發者名與全球範圍仍待確認。 |
+
+### 交接後尚未完成
+
+- 16筆均待確認；完整通過0筆，排除0筆。需實際對照影片，修正推估時間並判定推薦或僅提及；不能從外部商品頁推論推薦事實。
+- 依上表處理 ISBN、版本、人員、庫存及正式版／試玩版差異；這些發現僅記錄，草稿未修改或刪除。
+- 8個誠品連結尚無讀墨紙本／讀墨電子書／Kobo均無可靠連結的查找紀錄，平台備援條件尚未完成。
+- 原始 Gemini v15 Markdown／逐字稿不在上一輪 main 檔案清單；原摘要檔名、短句及推薦／僅提及數量待補。標籤、適合對象、系列總集數與背景仍需確認。
+- 上一輪 Schema（含 format checker）16/16 Work及既有範例通過；結構通過不代表內容已核實。
+- 本次僅 Git 交接，不繼續 YouTube 核對、URL搜尋或發布；所有16筆仍為 needs_review，Recommendation 維持 partially_verified，沒有改成 published。
