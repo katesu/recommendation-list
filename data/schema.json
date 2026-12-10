@@ -140,7 +140,8 @@
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "isbn": { "type": "string" },
+        "isbn": { "type": "string", "description": "紙本／實體版本的 ISBN；不可用來代替電子書 EISBN。" },
+        "eisbn": { "type": "string", "description": "電子書版本的 EISBN；與紙本 ISBN 分開保存。" },
         "publisher": { "type": "string" },
         "format": { "type": "string" },
         "release_date": { "type": "string", "format": "date" }

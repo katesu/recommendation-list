@@ -25,7 +25,8 @@
 - [x] 確認書籍、遊戲、動畫與無法取得作品的資料可以通過同一套 Schema。
 - [x] 建立可重複執行的直播摘要驗證流程：`REVIEW_WORKFLOW.md`，並納入 Agent 工作規則。
 - [ ] 從一集真實直播建立第一批推薦資料。
-  - 第一集16筆仍待審；13個取得頁的既有查證結果與版本差異已交接至 [審核紀錄](data/drafts/episode-2024-12-08-review.md)。影片／時間戳、資料修正與平台優先順序尚未完成，草稿未改動。
+  - 第一集16筆仍待審；外部 URL、ISBN／EISBN、版本與取得方式已整理至 [審核紀錄](data/drafts/episode-2024-12-08-review.md)，並寫回可直接確認的 draft metadata。影片／時間戳與推薦／僅提及判定依使用者要求暫停，仍維持 `needs_review`。
+  - 時間戳回填表：[episode-2024-12-08-timestamp-verification-handoff.md](data/drafts/episode-2024-12-08-timestamp-verification-handoff.md)
 - [ ] 用真實資料驗證多種作品類型、重複推薦與不同取得方式能共存。
 - [ ] 建立第一批已確認的推薦資料範例。
 - [ ] 決定來源直播的保存方式與時間點記錄方式。
