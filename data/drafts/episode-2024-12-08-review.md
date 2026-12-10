@@ -107,3 +107,26 @@
 - 原始 Gemini v15 Markdown／逐字稿不在上一輪 main 檔案清單；原摘要檔名、短句及推薦／僅提及數量待補。標籤、適合對象、系列總集數與背景仍需確認。
 - 上一輪 Schema（含 format checker）16/16 Work及既有範例通過；結構通過不代表內容已核實。
 - 本次僅 Git 交接，不繼續 YouTube 核對、URL搜尋或發布；所有16筆仍為 needs_review，Recommendation 維持 partially_verified，沒有改成 published。
+
+## 書籍平台優先順序查找（2026-12-10）
+
+針對目前 8 個誠品取得頁，已嘗試使用 Kobo 搜尋；Readmoo 搜尋端點回傳代理 HTTP 403，因此不能把「未找到」解讀為 Readmoo 沒有作品頁。
+
+### 可確認的 Kobo 直接頁候選
+
+- `火山怪獸大黑：獨歸崙主`：<https://www.kobo.com/tw/zh/ebook/ABzrFao7Lz2ajR-dyxVXwQ>，Kobo 頁面 ISBN `9786269881130`。
+- `火山怪獸大黑：熔岩序曲`：<https://www.kobo.com/tw/zh/ebook/eNVDfFOqeDOwZfi13ieu8g>，Kobo 頁面 ISBN `9786269881147`。
+- `Steel Ball Run` 第 1 集：<https://www.kobo.com/tw/zh/ebook/jojo-s-bizarre-adventure-part-7-steel-ball-run-vol-1>，Kobo 頁面 ISBN `9781974756582`；搜尋結果另有第 2 集至第 12 集頁面，但不能因此建立全部集數資料。
+- `地。—關於地球的運動—` 第 1 集：<https://www.kobo.com/tw/zh/ebook/Pbze620HRj-zmo9o9aiV7w>；頁面可對應作品，需再補頁面 ISBN。搜尋結果另有第 2、4、6 集頁面，但不能因此建立全部集數資料。
+
+### 目前不能當替代頁的結果
+
+- `什麼是民主？` 與 `這就是獨裁`：Kobo 搜尋主要找到三冊套書或不相關作品；套書不能當成單一本作品的直接電子書頁。
+- `如果我是市長`、`人，你有權利！`、`民主國家如何死亡`：目前 Kobo 搜尋結果未找到可確認同名、作者與版本相符的直接頁。
+- Readmoo：搜尋端點被代理 403 阻擋，尚未完成查找。
+
+### 可安全寫回與仍需決策
+
+- 可安全寫回：已直接讀到且與頁面相符的 ISBN、出版者、格式、集數標示與最後檢查日期；這些屬於外部取得方式資料，不代表影片推薦已核實。
+- 需先決策：是否把系列的 Kobo 第 1 集頁作為「系列代表頁」，以及《火山怪獸大黑》兩個電子版本是否都屬於影片推薦範圍。
+- 不可直接寫回：把套書當單本替代頁、把單集頁宣稱為全系列、把 Readmoo 查不到當成不存在，或把外部頁面內容寫成影片推薦理由。
