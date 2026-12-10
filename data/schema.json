@@ -1,0 +1,161 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://recommendation-list.example/schema/work-record.json",
+  "title": "Recommendation List Work Record",
+  "description": "A work and its recommendation history, access options, and SEO overrides.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "title", "type", "status", "recommendations", "access_options"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$",
+      "description": "Stable identifier. Do not change after publication."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "alternative_titles": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "type": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9-]*$",
+      "description": "Extensible type key, such as book, game, anime, or a future type."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["draft", "needs_review", "published", "corrected", "withdrawn"]
+    },
+    "creators": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/creator" },
+      "uniqueItems": true
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "audience": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "description": {
+      "type": "string"
+    },
+    "type_details": {
+      "type": "object",
+      "description": "Optional type-specific fields. New types can be added without changing the core schema.",
+      "additionalProperties": true
+    },
+    "recommendations": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/recommendation" }
+    },
+    "access_options": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/accessOption" }
+    },
+    "seo": {
+      "$ref": "#/$defs/seoOverrides"
+    },
+    "last_reviewed_at": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "$defs": {
+    "creator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "role": { "type": "string", "minLength": 1 }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url"],
+      "properties": {
+        "url": { "type": "string", "format": "uri" },
+        "title": { "type": "string" },
+        "timestamp": {
+          "type": "string",
+          "pattern": "^([0-9]{1,2}:)?[0-9]{1,2}:[0-9]{2}$",
+          "description": "Timestamp in H:MM:SS, MM:SS, or M:SS format."
+        }
+      }
+    },
+    "recommendation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "recommended_on", "reason_summary", "source", "verification_status"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "episode_id": { "type": "string", "minLength": 1 },
+        "recommended_on": { "type": "string", "format": "date" },
+        "reason_summary": { "type": "string", "minLength": 1 },
+        "source": { "$ref": "#/$defs/source" },
+        "verification_status": {
+          "type": "string",
+          "enum": ["unverified", "partially_verified", "verified"]
+        },
+        "notes": { "type": "string" }
+      }
+    },
+    "accessOption": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "availability"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "kind": {
+          "type": "string",
+          "enum": ["purchase", "rental", "subscription", "streaming", "free", "library", "official", "other"]
+        },
+        "provider": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "format": "uri" },
+        "region": { "type": "string" },
+        "language": { "type": "string" },
+        "format": { "type": "string" },
+        "edition": { "$ref": "#/$defs/edition" },
+        "availability": {
+          "type": "string",
+          "enum": ["available", "unavailable", "out_of_print", "unknown"]
+        },
+        "last_checked_at": { "type": "string", "format": "date" },
+        "affiliate": { "type": "boolean", "default": false },
+        "notes": { "type": "string" }
+      }
+    },
+    "edition": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "isbn": { "type": "string" },
+        "publisher": { "type": "string" },
+        "format": { "type": "string" },
+        "release_date": { "type": "string", "format": "date" }
+      }
+    },
+    "seoOverrides": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "description": { "type": "string", "minLength": 1 },
+        "slug": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "og_image": { "type": "string", "format": "uri" },
+        "noindex": { "type": "boolean", "default": false }
+      }
+    }
+  }
+}

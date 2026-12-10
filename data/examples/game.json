@@ -1,0 +1,26 @@
+{
+  "id": "game-example",
+  "title": "遊戲作品範例",
+  "type": "game",
+  "status": "draft",
+  "creators": [
+    { "name": "開發團隊範例", "role": "developer" }
+  ],
+  "tags": ["獨立遊戲"],
+  "audience": ["青少年", "成人"],
+  "type_details": {
+    "platforms": ["PC", "Nintendo Switch"],
+    "developer": "開發團隊範例"
+  },
+  "recommendations": [],
+  "access_options": [
+    {
+      "id": "access-game-example-store",
+      "kind": "purchase",
+      "provider": "遊戲商店範例",
+      "url": "https://example.com/games/example",
+      "availability": "unknown",
+      "last_checked_at": "2026-01-10"
+    }
+  ]
+}

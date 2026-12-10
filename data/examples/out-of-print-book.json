@@ -1,0 +1,24 @@
+{
+  "id": "book-example-out-of-print",
+  "title": "絕版書籍範例",
+  "type": "book",
+  "status": "published",
+  "creators": [
+    { "name": "作者範例", "role": "author" }
+  ],
+  "audience": ["成人"],
+  "type_details": {
+    "language": "zh-TW"
+  },
+  "recommendations": [],
+  "access_options": [
+    {
+      "id": "access-out-of-print",
+      "kind": "purchase",
+      "provider": "出版社資料範例",
+      "availability": "out_of_print",
+      "last_checked_at": "2026-01-10",
+      "notes": "保留作品資料，但目前沒有可靠的購買連結。"
+    }
+  ]
+}

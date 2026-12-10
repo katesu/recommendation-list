@@ -1,0 +1,54 @@
+{
+  "id": "book-example-the-left-hand-of-darkness",
+  "title": "The Left Hand of Darkness",
+  "alternative_titles": ["黑暗的左手"],
+  "type": "book",
+  "status": "published",
+  "creators": [
+    { "name": "Ursula K. Le Guin", "role": "author" }
+  ],
+  "tags": ["科幻", "小說"],
+  "audience": ["成人"],
+  "description": "書籍作品資料範例。",
+  "type_details": {
+    "language": "en",
+    "original_title": "The Left Hand of Darkness"
+  },
+  "recommendations": [
+    {
+      "id": "rec-example-2026-01-06",
+      "episode_id": "episode-2026-01-06",
+      "recommended_on": "2026-01-06",
+      "reason_summary": "這是推薦理由的整理摘要範例，不是直播逐字稿。",
+      "source": {
+        "url": "https://example.com/source/episode-2026-01-06",
+        "title": "直播集數範例",
+        "timestamp": "01:23:45"
+      },
+      "verification_status": "verified"
+    }
+  ],
+  "access_options": [
+    {
+      "id": "access-book-example-ebook",
+      "kind": "purchase",
+      "provider": "電子書平台範例",
+      "url": "https://example.com/books/example",
+      "region": "TW",
+      "language": "zh-TW",
+      "format": "ebook",
+      "edition": {
+        "isbn": "9780000000000",
+        "publisher": "出版社範例",
+        "format": "電子書"
+      },
+      "availability": "available",
+      "last_checked_at": "2026-01-10",
+      "affiliate": false
+    }
+  ],
+  "seo": {
+    "slug": "the-left-hand-of-darkness"
+  },
+  "last_reviewed_at": "2026-01-10"
+}

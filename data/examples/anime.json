@@ -1,0 +1,27 @@
+{
+  "id": "anime-example",
+  "title": "動畫作品範例",
+  "type": "anime",
+  "status": "draft",
+  "creators": [
+    { "name": "製作公司範例", "role": "studio" }
+  ],
+  "tags": ["動畫"],
+  "audience": ["青少年"],
+  "type_details": {
+    "studio": "製作公司範例",
+    "seasons": 1
+  },
+  "recommendations": [],
+  "access_options": [
+    {
+      "id": "access-anime-example-streaming",
+      "kind": "streaming",
+      "provider": "串流平台範例",
+      "availability": "unavailable",
+      "region": "TW",
+      "last_checked_at": "2026-01-10",
+      "notes": "目前沒有確認到可用的合法串流連結。"
+    }
+  ]
+}
