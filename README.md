@@ -28,6 +28,7 @@
 - [AGENTS.md](AGENTS.md)：Codex 與開發者的工作規則
 - [REVIEW_WORKFLOW.md](REVIEW_WORKFLOW.md)：每次直播摘要的固定驗證流程
 - [Gemini 直播整理 Prompt](prompts/gemini-youtube-recommendation-extraction.md)：將 YouTube 直播整理成 Markdown 摘要
+- [Gemini 時間點核對 Prompt](prompts/gemini-youtube-timestamp-verification.md)：核對既有摘要的影片內容與時間戳
 
 ## 文件優先順序
 
